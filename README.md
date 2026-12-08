@@ -11,7 +11,7 @@
 
 ## ダウンロード
 
-**[SkyAlarm-1.1.7.zip をダウンロード（約 150MB）](https://github.com/AnonOrcinus/SkyAlarm/releases/download/v1.1.7/SkyAlarm-1.1.7.zip)**
+**[SkyAlarm-1.1.8.zip をダウンロード（約 150MB）](https://github.com/AnonOrcinus/SkyAlarm/releases/download/v1.1.8/SkyAlarm-1.1.8.zip)**
 
 押すとすぐにダウンロードが始まります。無料です。
 これまでのバージョンと更新内容は [Releases](https://github.com/AnonOrcinus/SkyAlarm/releases) で見られます。
